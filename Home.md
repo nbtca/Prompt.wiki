@@ -1,1 +1,3 @@
-Welcome to the Prompt wiki!
+Prompt 仓库维基
+
+初始化中，预计编写本项目的主要实现目标以及核心原则
