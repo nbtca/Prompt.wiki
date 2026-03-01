@@ -1,29 +1,15 @@
-# NBTCA Prompt
+# NBTCA Prompt Wiki
 
-Terminal-based information system for NingboTech Computer Association.
-
-## Design Philosophy
-
-- Build multi-independent tools, each tool focuses on one thing
-- K.I.S.S. (Keep It Simple Stupid)
-- Gather tools to construct interactive service
+Source of truth for project documentation.
 
 ## Pages
 
-- [[Development]] - Setup, commands, project structure
-- [[Features]] - Capabilities and documentation viewer
-- [[Terminal-Compatibility]] - Supported terminals and rendering
-- [[FAQ]] - Common issues and solutions
-- [[Changelog]] - Version history
+- [Getting Started](Getting-Started)
+- [Development Guide](Development-Guide)
+- [Terminal UX](Terminal-UX)
+- [Release Notes](Release-Notes)
 
-## Services
+## Project
 
-NBTCA provides:
-
-- Blog about activities and skills
-- NBTCA Calendar and notification
-- Repair service
-- Tech support
-- Open source code of service support applications
-- Docs of archive
-- Minecraft server
+- Repository: https://github.com/nbtca/Prompt
+- Package: https://www.npmjs.com/package/@nbtca/prompt
